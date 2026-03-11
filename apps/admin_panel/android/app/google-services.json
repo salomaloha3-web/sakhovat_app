@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "414945766769",
+    "project_id": "sakhovat-app",
+    "storage_bucket": "sakhovat-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414945766769:android:ef6e36f0ad10a70f681ad0",
+        "android_client_info": {
+          "package_name": "com.sakhovat.admin_panel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvqaobx2Tl0ZLMSyv6waAkNYVuxLKkksI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
